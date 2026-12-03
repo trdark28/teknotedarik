@@ -1,0 +1,33 @@
+{
+  "name": "teknotedarik-b2b-platform",
+  "version": "1.0.0",
+  "private": true,
+  "description": "TeknoTedarik Kurumsal B2B Toptan Elektronik Yönetim Platformu",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "next": "^14.2.15",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "@supabase/supabase-js": "^2.45.4",
+    "@supabase/ssr": "^0.5.1",
+    "decimal.js": "^10.4.3",
+    "zod": "^3.23.8",
+    "lucide-react": "^0.453.0",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "@types/node": "^20.16.10",
+    "@types/react": "^18.3.11",
+    "@types/react-dom": "^18.3.0",
+    "autoprefixer": "^10.4.20",
+    "postcss": "^10.4.20",
+    "tailwindcss": "^3.4.13",
+    "typescript": "^5.6.3"
+  }
+}

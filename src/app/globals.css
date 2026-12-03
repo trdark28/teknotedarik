@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --brand-navy: #0A1128;
+  --brand-electric: #0066FF;
+  --brand-success: #10B981;
+  --brand-danger: #EF4444;
+}
