@@ -12,7 +12,7 @@ export function createSupabaseServerClient() {
         getAll() {
           return cookieStore.getAll();
         },
-        setAll(cookiesToSet) {
+        setAll(cookiesToSet: { name: string; value: string; options?: Record<string, unknown> }[]) {
           try {
             cookiesToSet.forEach(({ name, value, options }) =>
               cookieStore.set(name, value, options)
@@ -26,10 +26,6 @@ export function createSupabaseServerClient() {
   );
 }
 
-/**
- * STRICTLY SERVER-ONLY CLIENT.
- * Never import in client components or expose SUPABASE_SERVICE_ROLE_KEY.
- */
 export function createSupabaseAdminClient() {
   if (typeof window !== "undefined") {
     throw new Error("Service Role istemcisi tarayıcı tarafında kullanılamaz!");
